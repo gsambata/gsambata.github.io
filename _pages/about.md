@@ -57,16 +57,15 @@ I hold a PhD in Applied Mathematics and Scientific Computing from the University
       </figure>
     </div>
   </div>
-  <div class="home-interests__col">
-  <div class="home-interests__item">
-    <h4>Multi-physics &amp; domain decomposition</h4>
+<div class="home-interests__item">
+    <h4>Multi-physics and heterogeneous coupling</h4>
     <p>Schwarz coupling of heterogeneous and multi-physics problems, thermo-hydro-mechanical systems. I am also working on acceleration-based non-overlapping Schwarz schemes for heterogeneous coupling. Current research: Schwarz coupling for heterogeneous and multi-physics problems with I. Tezaur (Sandia).</p>
-  </div>
-  <div class="home-interests__item">
+</div>
+<div class="home-interests__item">
     <h4>Scientific machine learning</h4>
     <p>Multi-fidelity coupling with neural operators, invertible and neural networks for reduced models. Current research: Multi-fidelity coupling (finite elements and neural operators) with I. Tezaur (Sandia), S. Goswami (Johns Hopkins University); invertible neural networks for efficient reduced numerical models (INFERNO ANR project) with J. Aghili (University of Strasbourg), E. Frank (Inria Nancy Grand Est).</p>
-  </div>
-  </div>
+</div>
+
 </div>
 
 ## Supervision
