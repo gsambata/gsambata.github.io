@@ -164,3 +164,62 @@
     }
   }
 }
+
+/* ==========================================================================
+   Compact publications list
+   ========================================================================== */
+
+.pub-list__item {
+  margin: 0 0 0.9em;
+  padding-bottom: 0.6em;
+  border-bottom: 1px solid $border-color;
+  font-size: 0.9em;
+  line-height: 1.45;
+}
+
+.pub-list__title {
+  color: $darker-gray;
+  font-weight: 600;
+}
+
+.pub-list__meta {
+  margin-top: 0.15em;
+  font-size: 0.85em;
+  color: $gray;
+
+  span + span::before {
+    content: " · ";
+  }
+
+  a {
+    margin-left: 0.35em;
+    font-weight: 600;
+  }
+}
+
+/* ==========================================================================
+   Compact talks list
+   ========================================================================== */
+
+.talk-list__item {
+  margin: 0 0 0.9em;
+  padding-bottom: 0.6em;
+  border-bottom: 1px solid $border-color;
+  font-size: 0.9em;
+  line-height: 1.45;
+}
+
+.talk-list__venue {
+  color: $darker-gray;
+  font-weight: 600;
+}
+
+.talk-list__meta {
+  margin-top: 0.15em;
+  font-size: 0.85em;
+  color: $gray;
+
+  span + span::before {
+    content: " · ";
+  }
+}

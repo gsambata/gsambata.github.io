@@ -1,0 +1,9 @@
+{% include base_path %}
+
+<div class="talk-list__item">
+  <div class="talk-list__venue">{{ post.venue }}</div>
+  <div class="talk-list__meta">
+    {% if post.location %}<span>{{ post.location }}</span>{% endif %}
+    {% if post.date %}<span>{{ post.date | date: "%Y" }}</span>{% endif %}
+  </div>
+</div>

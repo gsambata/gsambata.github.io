@@ -1,0 +1,24 @@
+{% include base_path %}
+
+{% assign link_label = "" %}
+{% if post.paperurl %}
+  {% assign url = post.paperurl | downcase %}
+  {% if url contains "arxiv" %}
+    {% assign link_label = "arXiv" %}
+  {% elsif url contains "hal.science" or url contains "hal." %}
+    {% assign link_label = "HAL" %}
+  {% elsif url contains "doi" %}
+    {% assign link_label = "DOI" %}
+  {% else %}
+    {% assign link_label = "Paper" %}
+  {% endif %}
+{% endif %}
+
+<div class="pub-list__item">
+  <div class="pub-list__title">{{ post.title | markdownify | remove: "<p>" | remove: "</p>" }}</div>
+  <div class="pub-list__meta">
+    {% if post.venue %}<span>{{ post.venue }}</span>{% endif %}
+    {% if post.date %}<span>{{ post.date | default: "1900-01-01" | date: "%Y" }}</span>{% endif %}
+    {% if post.paperurl %}<a href="{{ post.paperurl }}">{{ link_label }}</a>{% endif %}
+  </div>
+</div>
