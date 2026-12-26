@@ -11,6 +11,10 @@ source "https://rubygems.org"
 
 gem "github-pages", group: :jekyll_plugins
 
+# Pin logger below 1.6: its Fiber-aware level tracking is incompatible
+# with the logging wrapper shipped with Jekyll 3.9 (academicpages).
+gem "logger", "~> 1.5.0"
+
 # If you want to use Jekyll native, uncomment the line below.
 # To upgrade, run `bundle update`.
 

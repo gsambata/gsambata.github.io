@@ -6,7 +6,8 @@ collection: supervision
 author_profile: true
 ---
 
-{% for item in site.supervision %}
-- [{{ item.title }}]({{ item.url }})
-{% endfor %}
+{% include base_path %}
 
+{% for item in site.supervision reversed %}
+- [{{ item.title }}]({{ item.url | relative_url }})
+{% endfor %}

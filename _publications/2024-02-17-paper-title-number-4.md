@@ -1,15 +1,13 @@
 ---
 title: "An optimization-based model order reduction approach for coupled problems: application to thermo-hydro-mechanical systems"
 collection: publications
-category: conferences
+category: pre-publications
 permalink: /publication/2024-02-17-paper-title-number-4
-#excerpt: 'This paper is about fixing template issue #693.'
 date: 2023-1-1
-venue: 'Semantic Scholar CorpusID:265356225'
-paperurl: 'https://www.scipedia.com/wd/images/d/d9/Draft_Sanchez_Pinedo_755799274pap_193.pdf'
-#citation: 'Your Name, You. (2024). &quot;Paper Title Number 3.&quot; <i>GitHub Journal of Bugs</i>. 1(3).'
+venue: 'Preprint (Semantic Scholar CorpusID:265356225)'
+paperurl: 'https://api.semanticscholar.org/CorpusID:265356225'
 ---
-### Abstract <br>
+### Abstract
 In this work we develop a component-based model order reduction (CB-pMOR)
 procedure for a class of problems in nonlinear mechanics with internal variables. The work is
 motivated by applications to thermo-hydro-mechanical (THM) systems for radioactive waste

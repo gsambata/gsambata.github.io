@@ -1,11 +1,11 @@
 ---
-title: "Programmation orientée objet en Python"
+title: "Programmation en Python"
 collection: teaching
-type: "Undergraduate. Full course (theoretical and exercise lessons)"
-permalink: /teaching/2015-spring-teaching-1
+type: "Master — Full course (lectures and exercise sessions)"
+permalink: /teaching/2015-spring-teaching-2
 venue: "École Nationale des Ponts et Chaussées"
-date: November 2024-January 2024
-<>location: "City, Country"
+date: November 2024-January 2025
+location: ""
 ---
 The primary aim of the module is to present the key concepts of object-oriented programming and to illustrate these concepts, which are largely independent of the programming language, using the Python language. The module therefore follows on from the teaching of procedural Python in preparatory classes.
 The second objective of the module is to show how object-oriented programming can be used to produce higher-quality code that is easier to understand, maintain, and extend. To achieve this, the basic aspects of modeling are covered, i.e. the techniques, practices, and notation that enable the description of a problem in natural language to be translated into a program.<br />

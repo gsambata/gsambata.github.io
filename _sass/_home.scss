@@ -1,0 +1,166 @@
+/* ==========================================================================
+   Homepage
+   ========================================================================== */
+
+.home-hero {
+  padding: 0.5em 0 1.8em;
+  border-bottom: 1px solid $border-color;
+  margin-bottom: 2em;
+}
+
+.home-hero__eyebrow {
+  margin: 0 0 0.35em;
+  font-size: 0.78em;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: $gray;
+}
+
+.home-hero__title {
+  margin: 0;
+  font-size: 2.6em;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  color: $darker-gray;
+}
+
+.home-hero__tagline {
+  margin: 0.5em 0 0;
+  font-size: 1.05em;
+  color: $gray;
+}
+
+.home-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6em;
+  margin: 1.5em 0 0;
+}
+
+.home-links__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45em;
+  padding: 0.45em 0.9em;
+  border: 1px solid $border-color;
+  border-radius: 4px;
+  font-size: 0.85em;
+  color: $text-color;
+  text-decoration: none;
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+
+  &:hover,
+  &:focus {
+    border-color: $gray;
+    color: $darker-gray;
+    background: rgba(0, 0, 0, 0.02);
+  }
+
+  i {
+    color: $gray;
+  }
+}
+
+/* Research interests grid */
+
+.home-interests {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1em;
+  margin: 1em 0 2em;
+}
+
+.home-interests__item {
+  padding: 1.1em 1.2em;
+  border: 1px solid $border-color;
+  border-radius: 6px;
+
+  i {
+    font-size: 1.05em;
+    color: $gray;
+    margin-bottom: 0.5em;
+  }
+
+  h4 {
+    margin: 0 0 0.3em;
+    font-size: 0.95em;
+    color: $darker-gray;
+  }
+
+  p {
+    margin: 0;
+    font-size: 0.82em;
+    line-height: 1.5;
+    color: $gray;
+  }
+}
+
+/* Research blocks */
+
+.home-research__block {
+  margin-bottom: 2.5em;
+
+  h3 {
+    font-size: 1.15em;
+    margin: 0 0 0.6em;
+    padding-bottom: 0.35em;
+    border-bottom: 1px solid $border-color;
+    color: $darker-gray;
+  }
+}
+
+.home-figures {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 1.5em;
+  margin: 1.4em 0 0;
+
+  figure {
+    margin: 0;
+    flex: 1 1 240px;
+    max-width: 340px;
+    text-align: center;
+
+    img,
+    video {
+      max-width: 100%;
+      height: auto;
+      border-radius: 4px;
+    }
+  }
+
+  figcaption {
+    margin-top: 0.6em;
+    font-size: 0.78em;
+    line-height: 1.45;
+    color: $gray;
+  }
+}
+
+.home-figures--single {
+  figure,
+  video {
+    max-width: 340px;
+  }
+}
+
+@media screen and (max-width: $small) {
+  .home-hero__title {
+    font-size: 2em;
+  }
+}
+
+@media screen and (max-width: $medium) {
+  .home-figures {
+    flex-direction: column;
+    align-items: center;
+
+    figure {
+      max-width: 100%;
+    }
+  }
+}

@@ -21,12 +21,12 @@ repository               : "gsambata/gsambata.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "profile.jpg"
   name             : "Giulia Sambataro"
   pronouns         : # example: "she/her"  
-  bio              : "Chargée de Recherche"
-  location         : "France"
-  employer         : "Inria"
+  bio              : "Permanent researcher (Chargée de Recherche)"
+  location         : "Strasbourg, France"
+  employer         : "Inria / University of Strasbourg"
   uri              : # URL
   email            : "giulia.sambataro@inria.fr" 
 
