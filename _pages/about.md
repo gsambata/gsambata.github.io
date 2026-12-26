@@ -10,12 +10,11 @@ redirect_from:
 {% include base_path %}
 
 <div class="home-hero">
-  <p class="home-hero__eyebrow">Chargée de Recherche, Inria &amp; University of Strasbourg</p>
-  <h1 class="home-hero__title">Giulia Sambataro</h1>
+  <p class="home-hero__eyebrow">Chargée de Recherche, Inria and University of Strasbourg</p>
   <p class="home-hero__tagline">Numerical analysis, model order reduction, and scientific computing</p>
 </div>
 
-I am a permanent researcher (*Chargée de Recherche*) at [Inria Nancy Grand Est](https://www.inria.fr/fr/centre-inria-universite-lorraine) and the [IRMA laboratory](https://irma.math.unistra.fr) of the University of Strasbourg, in the [MACARON](https://www.inria.fr/fr/macaron) team.
+I am a scientific researcher (*Chargée de Recherche*) at [Inria Nancy Grand Est](https://www.inria.fr/fr/centre-inria-universite-lorraine) and the [IRMA laboratory](https://irma.math.unistra.fr) of the University of Strasbourg, in the [MACARON](https://www.inria.fr/fr/macaron) team.
 
 I hold a PhD in Applied Mathematics and Scientific Computing from the University of Bordeaux (2019–2022), under the supervision of [Prof. A. Iollo](https://www.math.u-bordeaux.fr/~aiollo/Home.html) and [Dr. T. Taddei](https://www.math.u-bordeaux.fr/~ttaddei/). Before my current position I was a postdoctoral associate at École Nationale des Ponts et Chaussées (CERMICS, MATHERIALS team, with [Prof. V. Ehrlacher](https://team.inria.fr/matherials/team-members/virginie-ehrlacher-galland/)).
 
@@ -87,5 +86,4 @@ I received funding through the [SIAM C.H. Robinson Postdoctoral Support Program]
 ## Contact
 
 - Email: [giulia.sambataro@inria.fr](mailto:giulia.sambataro@inria.fr)
-- Office: UFR de mathématique et d'informatique, 7 rue René Descartes, 67084 Strasbourg Cedex, France
 - More on my [CV]({{ base_path }}/files/cv.pdf), [Google Scholar](https://scholar.google.com/citations?user=PURR46sAAAAJ), and [ResearchGate](https://www.researchgate.net/profile/Giulia-Sambataro-2).
