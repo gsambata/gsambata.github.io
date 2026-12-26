@@ -25,7 +25,7 @@ I hold a PhD in Applied Mathematics and Scientific Computing from the University
   <a class="home-links__btn" href="mailto:giulia.sambataro@inria.fr"><i class="fas fa-envelope" aria-hidden="true"></i> Email</a>
 </div>
 
-## Research interests
+## Research overview
 
 <div class="home-interests">
   <div class="home-interests__item">
@@ -67,7 +67,8 @@ I hold a PhD in Applied Mathematics and Scientific Computing from the University
   </div>
 </div>
 
-## Current research
+
+### Current research
 
 - Projection-based model order reduction for contact problems with V. Ehrlacher (ENPC)
 - Schwarz coupling for heterogeneous and multi-physics problems with I. Tezaur (Sandia)
