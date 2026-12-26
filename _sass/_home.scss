@@ -229,24 +229,38 @@
    ========================================================================== */
 
 .teach-list__item {
-  margin: 0 0 0.9em;
-  padding-bottom: 0.6em;
+  margin: 0 0 1.4em;
+  padding-bottom: 1em;
   border-bottom: 1px solid $border-color;
-  font-size: 0.9em;
-  line-height: 1.45;
 }
 
 .teach-list__title {
+  margin: 0 0 0.4em;
+  font-size: 1em;
+  font-weight: 700;
   color: $darker-gray;
-  font-weight: 600;
+  border-bottom: 0;
 }
 
-.teach-list__meta {
-  margin-top: 0.15em;
-  font-size: 0.85em;
-  color: $gray;
+.teach-list__details {
+  margin: 0;
+  padding-left: 1em;
+  font-size: 0.88em;
+  line-height: 1.6;
+  color: $text-color;
 
-  span + span::before {
-    content: " · ";
+  li {
+    margin-bottom: 0.15em;
   }
+}
+
+.teach-list__label {
+  display: inline-block;
+  min-width: 6em;
+  margin-right: 0.5em;
+  font-size: 0.85em;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: $gray;
 }

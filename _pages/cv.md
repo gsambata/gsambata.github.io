@@ -54,18 +54,13 @@ You can download the full CV here: <a href="{{ base_path }}/files/cv.pdf">CV</a>
 
 ## Publications
 
-<ul>{% for post in site.publications reversed %}
-  {% include archive-single-cv.html %}
-{% endfor %}</ul>
+{% for post in site.publications reversed %}
+  {% include pub-list-item.html %}
+{% endfor %}
 
 ## Awards
 
 I received funding through the [SIAM C.H. Robinson Postdoctoral Support Program](https://www.siam.org/publications/siam-news/articles/congratulations-to-the-2025-siam-postdoctoral-support-program-recipients/) for two years (2025–2027), mentored by [Dr. Irina Tezaur](https://www.sandia.gov/-ikalash/staff/irina-tezaur/) (Sandia National Laboratories, Livermore, California).
-
-## Funding requests
-
-* ANR JCJC funding application: submitted in October 2026, on contact applications in model order reduction.
-* IRMIA ["financement léger"](https://irmiapp.unistra.fr/fr/appels-a-projets/financement-leger/) application: under preparation (rolling evaluation), to support participation in the COUPLED conference.
 
 ## Research visiting
 
