@@ -48,7 +48,7 @@ I hold a PhD in Applied Mathematics and Scientific Computing from the University
   </div>
   <div class="home-interests__item">
     <h4>Contact mechanics</h4>
-    <p>Contact mechanics and crowd motion problems with non-smooth constraints, including nonlinear model order reduction for parametrized discrete contact problems. In <a href="https://hal.science/hal-04936941v2">Ehrlacher &amp; Sambataro</a> we developed an efficient hybrid method for the prediction of particle positions.</p>
+    <p>Contact mechanics and crowd motion problems with non-smooth constraints, including nonlinear model order reduction for parametrized discrete contact problems. In <a href="https://hal.science/hal-04936941v2">Sambataro, Ehrlacher (2026)</a> we developed an efficient hybrid method for the prediction of particle positions.</p>
     <div class="home-figures">
       <figure>
         <img src="files/EQ_fig4_particle0_traj.png" alt="Trajectory of particle 0" loading="lazy">
