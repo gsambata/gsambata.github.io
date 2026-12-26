@@ -43,10 +43,6 @@ I hold a PhD in Applied Mathematics and Scientific Computing from the University
     </div>
   </div>
   <div class="home-interests__item">
-    <h4>Multi-physics &amp; domain decomposition</h4>
-    <p>Schwarz coupling of heterogeneous and multi-physics problems, thermo-hydro-mechanical systems.</p>
-  </div>
-  <div class="home-interests__item">
     <h4>Contact mechanics</h4>
     <p>Contact mechanics and crowd motion problems with non-smooth constraints, including nonlinear model order reduction for parametrized discrete contact problems. In <a href="https://hal.science/hal-04936941v2">Sambataro, Ehrlacher (2026)</a> we developed an efficient hybrid method for the prediction of particle positions.</p>
     <div class="home-figures">
@@ -61,9 +57,15 @@ I hold a PhD in Applied Mathematics and Scientific Computing from the University
       </figure>
     </div>
   </div>
+  <div class="home-interests__col">
+  <div class="home-interests__item">
+    <h4>Multi-physics &amp; domain decomposition</h4>
+    <p>Schwarz coupling of heterogeneous and multi-physics problems, thermo-hydro-mechanical systems. I am also working on acceleration-based non-overlapping Schwarz schemes for heterogeneous coupling.</p>
+  </div>
   <div class="home-interests__item">
     <h4>Scientific machine learning</h4>
     <p>Multi-fidelity coupling with neural operators, invertible and neural networks for reduced models.</p>
+  </div>
   </div>
 </div>
 

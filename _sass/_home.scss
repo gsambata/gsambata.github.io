@@ -115,6 +115,20 @@
       font-size: 0.72em;
     }
   }
+
+  &:first-child .home-figures figure {
+    max-width: 260px;
+  }
+}
+
+.home-interests__col {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2em;
+
+  .home-interests__item {
+    flex: 1;
+  }
 }
 
 /* Research blocks */
