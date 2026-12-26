@@ -30,8 +30,7 @@ I hold a PhD in Applied Mathematics and Scientific Computing from the University
 <div class="home-interests">
   <div class="home-interests__item">
     <h4>Model order reduction for parametrized, nonlinear systems</h4>
-    <p>Projection-based and component-based model order reduction. My doctoral thesis was motivated by the storage of high-level radioactive waste in geological media — I collaborated with <a href="https://www.andra.fr">Andra</a>, the French National Agency for Radioactive Waste Management. The Thermo-Hydro-Mechanical (THM) equations model the behaviour of temperature, interstitial water pressure and solid displacement in the proximity of geological repositories. From a mathematical perspective the THM system is coupled, time-dependent and highly nonlinear, and its solution depends on several parameters — geometric configuration (number, distance and size of repositories) or material properties of the medium. The need to solve the model many times for design and assessment justifies component-based parametric model order reduction (CB-pMOR).</p>
-    <p>In <a href="https://www.sciencedirect.com/science/article/pii/S0045782522007423">Iollo et al. 2023</a> I proposed a CB-pMOR formulation for stationary problems in nonlinear elasticity. In <a href="https://api.semanticscholar.org/CorpusID:265356225">Iollo et al. 2023b</a> and in my <a href="https://theses.hal.science/tel-04006932/document">PhD thesis</a> I extended the CB formulation to time-dependent nonlinear problems with internal variables, solving the THM problem of interest.</p>
+    <p>Projection-based and component-based model order reduction for parametrized, nonlinear systems. My PhD, in collaboration with <a href="https://www.andra.fr">Andra</a>, addressed the coupled, time-dependent and highly nonlinear Thermo-Hydro-Mechanical (THM) equations for radioactive waste repositories, where repeated parametric solves motivate component-based parametric MOR (CB-pMOR): see <a href="https://www.sciencedirect.com/science/article/pii/S0045782522007423">Iollo et al. 2023</a>, <a href="https://api.semanticscholar.org/CorpusID:265356225">Iollo et al. 2023b</a>, and my <a href="https://theses.hal.science/tel-04006932/document">PhD thesis</a>.</p>
     <div class="home-figures">
       <figure>
         <img src="files/radioactive_gif.gif" alt="Time evolution of the temperature field in a two-repository configuration" loading="lazy">
@@ -49,7 +48,7 @@ I hold a PhD in Applied Mathematics and Scientific Computing from the University
   </div>
   <div class="home-interests__item">
     <h4>Contact mechanics</h4>
-    <p>Contact mechanics and crowd motion problems with non-smooth constraints. During my postdoc I adapted recent approaches in nonlinear model reduction to predict solutions of time-dependent, parameterized discrete contact problems, taking crowd motion in the presence of obstacles as the model problem. In <a href="https://hal.science/hal-04936941v2">Ehrlacher &amp; Sambataro</a> I developed a hybrid method that predicts particle velocities and contact forces more accurately and efficiently than traditional approaches.</p>
+    <p>Contact mechanics and crowd motion problems with non-smooth constraints, including nonlinear model order reduction for parametrized discrete contact problems. In <a href="https://hal.science/hal-04936941v2">Ehrlacher &amp; Sambataro</a> we developed an efficient hybrid method for the prediction of particle positions.</p>
     <div class="home-figures">
       <figure>
         <img src="files/EQ_fig4_particle0_traj.png" alt="Trajectory of particle 0" loading="lazy">
