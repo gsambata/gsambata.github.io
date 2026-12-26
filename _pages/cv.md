@@ -94,9 +94,9 @@ I received funding through the [SIAM C.H. Robinson Postdoctoral Support Program]
 
 ## Teaching
 
-<ul>{% for post in site.teaching reversed %}
-  {% include archive-single-cv.html %}
-{% endfor %}</ul>
+{% for post in site.teaching reversed %}
+  {% include teaching-list-item.html %}
+{% endfor %}
 
 ## Skills and languages
 
