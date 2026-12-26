@@ -85,6 +85,7 @@ I received funding through the [SIAM C.H. Robinson Postdoctoral Support Program]
 
 ## Responsibilities
 
+* Local organizer of the [NeuralFEM workshop](https://michelduprez.fr/neuralFEM/)
 * Co-organizer of the [EDP seminars](https://irma.math.unistra.fr/seminaires/) at the University of Strasbourg, 2026–2027
 * Member of the M2 Jury 2026–2027 Mathematics of University of Strasbourg
 * Member of the *Comité Parité* of the University of Strasbourg
