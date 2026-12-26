@@ -13,7 +13,7 @@ You can download the full CV here: <a href="{{ base_path }}/files/cv.pdf">CV</a>
 
 ## Education
 
-* **PhD, Applied Mathematics and Scientific Computing** — Institut de Mathématiques de Bordeaux, University of Bordeaux, France (2019–2022)
+* **PhD, Applied Mathematics** — Institut de Mathématiques de Bordeaux, University of Bordeaux, France (2019–2022)
 * **MSc, Mathematical Engineering** — Politecnico di Milano, Milan, Italy (2016–2019), 106/110
 * **BSc, Computer Science and Automation Engineering** — Università Politecnica delle Marche, Ancona, Italy (2012–2015), 110/110 with honors
 * **High School** — Liceo Scientifico Leonardo Da Vinci, Jesi (Ancona), Italy (2008–2012), 100/100 with honors

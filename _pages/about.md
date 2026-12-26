@@ -15,7 +15,7 @@ redirect_from:
 
 I am a scientific researcher (*Chargée de Recherche*) at [Inria Nancy Grand Est](https://www.inria.fr/fr/centre-inria-universite-lorraine) and the [IRMA laboratory](https://irma.math.unistra.fr) of the University of Strasbourg, in the [MACARON](https://www.inria.fr/fr/macaron) team.
 
-I hold a PhD in Applied Mathematics and Scientific Computing from the University of Bordeaux (2019–2022), under the supervision of [Prof. A. Iollo](https://www.math.u-bordeaux.fr/~aiollo/Home.html) and [Dr. T. Taddei](https://www.math.u-bordeaux.fr/~ttaddei/). Before my current position I was a postdoctoral associate at École Nationale des Ponts et Chaussées (CERMICS, MATHERIALS team, with [Prof. V. Ehrlacher](https://team.inria.fr/matherials/team-members/virginie-ehrlacher-galland/)).
+I hold a PhD in Applied Mathematics from the University of Bordeaux (2019–2022), under the supervision of [Prof. A. Iollo](https://www.math.u-bordeaux.fr/~aiollo/Home.html) and [Dr. T. Taddei](https://www.math.u-bordeaux.fr/~ttaddei/). Before my current position I was a postdoctoral associate at École Nationale des Ponts et Chaussées (CERMICS, MATHERIALS team, with [Prof. V. Ehrlacher](https://team.inria.fr/matherials/team-members/virginie-ehrlacher-galland/)).
 
 <div class="home-links">
   <a class="home-links__btn" href="{{ base_path }}/files/cv.pdf"><i class="fas fa-file-lines" aria-hidden="true"></i> Curriculum Vitae</a>
