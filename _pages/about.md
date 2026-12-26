@@ -11,7 +11,6 @@ redirect_from:
 
 <div class="home-hero">
   <p class="home-hero__eyebrow">Chargée de Recherche, Inria and University of Strasbourg</p>
-  <p class="home-hero__tagline">Numerical analysis, model order reduction, and scientific computing</p>
 </div>
 
 I am a scientific researcher (*Chargée de Recherche*) at [Inria Nancy Grand Est](https://www.inria.fr/fr/centre-inria-universite-lorraine) and the [IRMA laboratory](https://irma.math.unistra.fr) of the University of Strasbourg, in the [MACARON](https://www.inria.fr/fr/macaron) team.
