@@ -1,0 +1,12 @@
+{% include base_path %}
+
+<div class="sup-list__item">
+  <h3 class="teach-list__title">{{ post.person }}</h3>
+  <ul class="teach-list__details">
+    {% if post.role %}<li><span class="teach-list__label">Type</span>{{ post.role }}</li>{% endif %}
+    {% if post.period %}<li><span class="teach-list__label">Period</span>{{ post.period }}</li>{% endif %}
+    {% if post.topic %}<li><span class="teach-list__label">Topic</span>{{ post.topic }}</li>{% endif %}
+    {% if post.institution %}<li><span class="teach-list__label">Institution</span>{{ post.institution }}</li>{% endif %}
+    {% if post.with %}<li><span class="teach-list__label">With</span>{{ post.with }}</li>{% endif %}
+  </ul>
+</div>

@@ -67,8 +67,8 @@
 
 .home-interests {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 1em;
+  grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+  gap: 1.2em;
   margin: 1em 0 2em;
 }
 
@@ -84,16 +84,36 @@
   }
 
   h4 {
-    margin: 0 0 0.3em;
+    margin: 0 0 0.4em;
     font-size: 0.95em;
     color: $darker-gray;
   }
 
   p {
-    margin: 0;
+    margin: 0 0 0.6em;
     font-size: 0.82em;
     line-height: 1.5;
     color: $gray;
+
+    a {
+      color: $gray;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+    }
+  }
+
+  .home-figures {
+    gap: 0.8em;
+    margin-top: 0.9em;
+
+    figure {
+      flex: 1 1 140px;
+      max-width: 200px;
+    }
+
+    figcaption {
+      font-size: 0.72em;
+    }
   }
 }
 

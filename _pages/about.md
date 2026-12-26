@@ -29,22 +29,40 @@ I hold a PhD in Applied Mathematics and Scientific Computing from the University
 
 <div class="home-interests">
   <div class="home-interests__item">
-    <i class="fas fa-wave-square" aria-hidden="true"></i>
-    <h4>Numerical methods for PDEs</h4>
-    <p>Projection-based and component-based model order reduction for parametrized, nonlinear systems.</p>
+    <h4>Model order reduction for parametrized, nonlinear systems</h4>
+    <p>Projection-based and component-based model order reduction. My doctoral thesis was motivated by the storage of high-level radioactive waste in geological media — I collaborated with <a href="https://www.andra.fr">Andra</a>, the French National Agency for Radioactive Waste Management. The Thermo-Hydro-Mechanical (THM) equations model the behaviour of temperature, interstitial water pressure and solid displacement in the proximity of geological repositories. From a mathematical perspective the THM system is coupled, time-dependent and highly nonlinear, and its solution depends on several parameters — geometric configuration (number, distance and size of repositories) or material properties of the medium. The need to solve the model many times for design and assessment justifies component-based parametric model order reduction (CB-pMOR).</p>
+    <p>In <a href="https://www.sciencedirect.com/science/article/pii/S0045782522007423">Iollo et al. 2023</a> I proposed a CB-pMOR formulation for stationary problems in nonlinear elasticity. In <a href="https://api.semanticscholar.org/CorpusID:265356225">Iollo et al. 2023b</a> and in my <a href="https://theses.hal.science/tel-04006932/document">PhD thesis</a> I extended the CB formulation to time-dependent nonlinear problems with internal variables, solving the THM problem of interest.</p>
+    <div class="home-figures">
+      <figure>
+        <img src="files/radioactive_gif.gif" alt="Time evolution of the temperature field in a two-repository configuration" loading="lazy">
+        <figcaption>Time evolution of temperature <em>T</em> [K] for a two-repository configuration.</figcaption>
+      </figure>
+      <figure>
+        <img src="files/schwarz.png" alt="Comparison of optimization-based coupling strategies" loading="lazy">
+        <figcaption>Our optimization-based method (red) with Gauss–Newton, quasi-Newton and overlapping Schwarz.</figcaption>
+      </figure>
+    </div>
   </div>
   <div class="home-interests__item">
-    <i class="fas fa-diagram-project" aria-hidden="true"></i>
     <h4>Multi-physics &amp; domain decomposition</h4>
     <p>Schwarz coupling of heterogeneous and multi-physics problems, thermo-hydro-mechanical systems.</p>
   </div>
   <div class="home-interests__item">
-    <i class="fas fa-people-group" aria-hidden="true"></i>
-    <h4>Variational inequalities</h4>
-    <p>Contact mechanics and crowd motion problems with non-smooth constraints.</p>
+    <h4>Contact mechanics</h4>
+    <p>Contact mechanics and crowd motion problems with non-smooth constraints. During my postdoc I adapted recent approaches in nonlinear model reduction to predict solutions of time-dependent, parameterized discrete contact problems, taking crowd motion in the presence of obstacles as the model problem. In <a href="https://hal.science/hal-04936941v2">Ehrlacher &amp; Sambataro</a> I developed a hybrid method that predicts particle velocities and contact forces more accurately and efficiently than traditional approaches.</p>
+    <div class="home-figures">
+      <figure>
+        <img src="files/EQ_fig4_particle0_traj.png" alt="Trajectory of particle 0" loading="lazy">
+      </figure>
+      <figure>
+        <img src="files/EQ_fig4_particle5_traj.png" alt="Trajectory of particle 5" loading="lazy">
+      </figure>
+      <figure>
+        <img src="files/EQ_fig4_particle10_traj.png" alt="Trajectory of particle 10" loading="lazy">
+      </figure>
+    </div>
   </div>
   <div class="home-interests__item">
-    <i class="fas fa-brain" aria-hidden="true"></i>
     <h4>Scientific machine learning</h4>
     <p>Multi-fidelity coupling with neural operators, invertible and neural networks for reduced models.</p>
   </div>
@@ -57,51 +75,6 @@ I hold a PhD in Applied Mathematics and Scientific Computing from the University
 - Multi-fidelity coupling (finite elements and neural operators) with I. Tezaur (Sandia), S. Goswami (Johns Hopkins University)
 - Invertible neural networks for efficient reduced numerical models (INFERNO ANR project) with J. Aghili (University of Strasbourg), E. Frank (Inria Nancy Grand Est)
 - Neural Galerkin and neural parametrizations with D. Lombardi (Inria Paris), C. Pagliantini (University of Pisa), V. Ehrlacher (ENPC)
-
-## Selected research
-
-<div class="home-research">
-
-<div class="home-research__block">
-<h3>Multi-physics problems: component-based model order reduction</h3>
-
-My doctoral thesis was motivated by the storage of high-level radioactive waste in geological media — I collaborated with [Andra](https://www.andra.fr), the French National Agency for Radioactive Waste Management. The Thermo-Hydro-Mechanical (THM) equations model the behaviour of temperature, interstitial water pressure and solid displacement in the proximity of geological repositories. From a mathematical perspective the THM system is coupled, time-dependent and highly nonlinear, and its solution depends on several parameters — geometric configuration (number, distance and size of repositories) or material properties of the medium. The need to solve the model many times for design and assessment justifies component-based parametric model order reduction (CB-pMOR).
-
-In [Iollo et al. 2023](https://www.sciencedirect.com/science/article/pii/S0045782522007423) I proposed a CB-pMOR formulation for stationary problems in nonlinear elasticity. In [Iollo et al. 2023b](https://api.semanticscholar.org/CorpusID:265356225) and in my [PhD thesis](https://theses.hal.science/tel-04006932/document) I extended the CB formulation to time-dependent nonlinear problems with internal variables, solving the THM problem of interest.
-
-<div class="home-figures">
-  <figure>
-    <img src="files/radioactive_gif.gif" alt="Time evolution of the temperature field in a two-repository configuration" loading="lazy">
-    <figcaption>Time evolution of temperature <em>T</em> [K] for a two-repository configuration.</figcaption>
-  </figure>
-  <figure>
-    <img src="files/schwarz.png" alt="Comparison of optimization-based coupling strategies" loading="lazy">
-    <figcaption>Our optimization-based method (red) with Gauss–Newton, quasi-Newton and overlapping Schwarz.</figcaption>
-  </figure>
-</div>
-</div>
-
-<div class="home-research__block">
-<h3>Multi-particle systems: model order reduction and machine learning</h3>
-
-During my postdoc I adapted recent approaches in nonlinear model reduction to predict solutions of time-dependent, parameterized discrete contact problems, taking crowd motion in the presence of obstacles as the model problem. I explored numerical approaches that combine the reduced-basis method with supervised machine learning techniques. In [Ehrlacher &amp; Sambataro](https://hal.science/hal-04936941v2) I developed a hybrid method that predicts particle velocities and contact forces more accurately and efficiently than traditional approaches.
-
-<figure class="home-figures home-figures--single">
-  <video muted loop playsinline preload="metadata" aria-label="Comparison between nonlinear reduced basis reconstruction and high-fidelity solutions">
-    <source src="files/nlRBvideo.mp4" type="video/mp4">
-  </video>
-  <figcaption>Nonlinear reduced-basis (nlRB) reconstruction of positions, with hyper-reduction via the Empirical Interpolation Method (EIM), compared with the high-fidelity (HF) solution.</figcaption>
-</figure>
-</div>
-
-<div class="home-research__block">
-<h3>Schwarz coupling and acceleration for heterogeneous problems</h3>
-
-With I. Tezaur (Sandia National Laboratories) I study relaxation and acceleration strategies in non-overlapping Schwarz alternating methods for coupling heterogeneous and multi-physics problems. See the preprint [On the role of relaxation and acceleration in the non-overlapping Schwarz alternating method for coupling](https://arxiv.org/abs/2603.17143).
-
-</div>
-
-</div>
 
 ## Supervision
 
