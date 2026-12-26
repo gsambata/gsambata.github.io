@@ -1,0 +1,3 @@
+{% include base_path %}
+
+<div class="teach-cv__item"><span class="teach-cv__title">{{ post.title | markdownify | remove: "<p>" | remove: "</p>" }}</span>{% if post.type %} — {{ post.type }}{% endif %}{% if post.venue %}, {{ post.venue }}{% endif %}{% if post.period %} ({{ post.period }}){% endif %}</div>

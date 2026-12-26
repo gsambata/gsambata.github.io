@@ -20,6 +20,12 @@ redirect_from:
   <li>Co-organizer of <a href="https://cermics-lab.enpc.fr/seminaires/data-transitions/">“Data transitions”</a>, a seminar series on data science at CERMICS, from its creation in June 2024 to January 2025</li>
 </ul>
 
+<h2>Project Supervision</h2>
+
+{% for post in site.supervision reversed %}
+  {% include supervision-list-item.html %}
+{% endfor %}
+
 <h2>Research visiting</h2>
 <ul>
   <li>Sandia National Laboratories, Livermore, California, USA — funded by the SIAM Postdoctoral Support Program, collaboration with I. Tezaur — 21 August–13 September 2026</li>
