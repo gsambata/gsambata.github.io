@@ -9,5 +9,8 @@ author_profile: true
 {% include base_path %}
 
 {% for item in site.supervision reversed %}
-- [{{ item.title }}]({{ item.url | relative_url }})
+<div class="sup-list__item">
+  <div class="sup-list__name">{{ item.person }}</div>
+  <div class="sup-list__details">{{ item.content | strip_html }}</div>
+</div>
 {% endfor %}
