@@ -1,5 +1,5 @@
 ---
-title: "A nonlinear reduced-order model for parametrized variational inequalities: application to crowd motion"
+title: "Model order reduction for parametrized variational inequalities: application to crowd motion"
 collection: publications #pre-print
 category: pre-publications
 permalink: /publication/2009-10-01-paper-title-number-6

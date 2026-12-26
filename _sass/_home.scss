@@ -223,3 +223,30 @@
     content: " · ";
   }
 }
+
+/* ==========================================================================
+   Compact teaching list
+   ========================================================================== */
+
+.teach-list__item {
+  margin: 0 0 0.9em;
+  padding-bottom: 0.6em;
+  border-bottom: 1px solid $border-color;
+  font-size: 0.9em;
+  line-height: 1.45;
+}
+
+.teach-list__title {
+  color: $darker-gray;
+  font-weight: 600;
+}
+
+.teach-list__meta {
+  margin-top: 0.15em;
+  font-size: 0.85em;
+  color: $gray;
+
+  span + span::before {
+    content: " · ";
+  }
+}

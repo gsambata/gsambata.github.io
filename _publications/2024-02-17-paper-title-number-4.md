@@ -1,10 +1,10 @@
 ---
 title: "An optimization-based model order reduction approach for coupled problems: application to thermo-hydro-mechanical systems"
 collection: publications
-category: pre-publications
+category: manuscripts
 permalink: /publication/2024-02-17-paper-title-number-4
 date: 2023-1-1
-venue: 'Preprint (Semantic Scholar CorpusID:265356225)'
+venue: 'Semantic Scholar CorpusID:265356225'
 paperurl: 'https://api.semanticscholar.org/CorpusID:265356225'
 ---
 ### Abstract

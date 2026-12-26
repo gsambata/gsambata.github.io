@@ -1,0 +1,10 @@
+{% include base_path %}
+
+<div class="teach-list__item">
+  <div class="teach-list__title">{{ post.title | markdownify | remove: "<p>" | remove: "</p>" }}</div>
+  <div class="teach-list__meta">
+    {% if post.type %}<span>{{ post.type }}</span>{% endif %}
+    {% if post.venue %}<span>{{ post.venue }}</span>{% endif %}
+    {% if post.period %}<span>{{ post.period }}</span>{% endif %}
+  </div>
+</div>

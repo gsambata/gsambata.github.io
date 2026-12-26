@@ -4,7 +4,8 @@ collection: teaching
 type: "Master — Full course (lectures and exercise sessions)"
 permalink: /teaching/2015-spring-teaching-2
 venue: "École Nationale des Ponts et Chaussées"
-date: November 2024-January 2025
+period: "November 2024-January 2025"
+date: 2025-01-01
 location: ""
 ---
 The primary aim of the module is to present the key concepts of object-oriented programming and to illustrate these concepts, which are largely independent of the programming language, using the Python language. The module therefore follows on from the teaching of procedural Python in preparatory classes.
