@@ -30,7 +30,7 @@ I hold a PhD in Applied Mathematics and Scientific Computing from the University
 <div class="home-interests">
   <div class="home-interests__item">
     <h4>Model order reduction for parametrized, nonlinear systems</h4>
-    <p>Projection-based and component-based model order reduction for parametrized, nonlinear systems. My PhD, in collaboration with <a href="https://www.andra.fr">Andra</a>, addressed the coupled, time-dependent and highly nonlinear Thermo-Hydro-Mechanical (THM) equations for radioactive waste repositories, where repeated parametric solves motivate component-based parametric MOR (CB-pMOR): see <a href="https://www.sciencedirect.com/science/article/pii/S0045782522007423">Iollo et al. 2023</a>, <a href="https://api.semanticscholar.org/CorpusID:265356225">Iollo et al. 2023b</a>, and my <a href="https://theses.hal.science/tel-04006932/document">PhD thesis</a>.</p>
+    <p>Projection-based and component-based model order reduction for parametrized, nonlinear systems. My PhD, in collaboration with <a href="https://www.andra.fr">Andra</a>, addressed the coupled, time-dependent and highly nonlinear Thermo-Hydro-Mechanical (THM) equations for radioactive waste repositories, where repeated parametric solves motivate component-based parametric MOR (CB-pMOR): see <a href="https://www.sciencedirect.com/science/article/pii/S0045782522007423">Iollo et al. 2023</a>, <a href="https://api.semanticscholar.org/CorpusID:265356225">Iollo et al. 2023b</a>, and my <a href="https://theses.hal.science/tel-04006932/document">PhD thesis</a>. Current research: Neural Galerkin and neural parametrizations with D. Lombardi (Inria Paris), C. Pagliantini (University of Pisa), V. Ehrlacher (ENPC).</p>
     <div class="home-figures">
       <figure>
         <img src="files/radioactive_gif.gif" alt="Time evolution of the temperature field in a two-repository configuration" loading="lazy">
@@ -44,7 +44,7 @@ I hold a PhD in Applied Mathematics and Scientific Computing from the University
   </div>
   <div class="home-interests__item">
     <h4>Contact mechanics</h4>
-    <p>Contact mechanics and crowd motion problems with non-smooth constraints, including nonlinear model order reduction for parametrized discrete contact problems. In <a href="https://hal.science/hal-04936941v2">Sambataro, Ehrlacher (2026)</a> we developed an efficient hybrid method for the prediction of particle positions.</p>
+    <p>Contact mechanics and crowd motion problems with non-smooth constraints, including nonlinear model order reduction for parametrized discrete contact problems. In <a href="https://hal.science/hal-04936941v2">Sambataro, Ehrlacher (2026)</a> we developed an efficient hybrid method for the prediction of particle positions. Current research: Projection-based model order reduction for contact problems with V. Ehrlacher (ENPC).</p>
     <div class="home-figures">
       <figure>
         <img src="files/EQ_fig4_particle0_traj.png" alt="Trajectory of particle 0" loading="lazy">
@@ -60,23 +60,14 @@ I hold a PhD in Applied Mathematics and Scientific Computing from the University
   <div class="home-interests__col">
   <div class="home-interests__item">
     <h4>Multi-physics &amp; domain decomposition</h4>
-    <p>Schwarz coupling of heterogeneous and multi-physics problems, thermo-hydro-mechanical systems. I am also working on acceleration-based non-overlapping Schwarz schemes for heterogeneous coupling.</p>
+    <p>Schwarz coupling of heterogeneous and multi-physics problems, thermo-hydro-mechanical systems. I am also working on acceleration-based non-overlapping Schwarz schemes for heterogeneous coupling. Current research: Schwarz coupling for heterogeneous and multi-physics problems with I. Tezaur (Sandia).</p>
   </div>
   <div class="home-interests__item">
     <h4>Scientific machine learning</h4>
-    <p>Multi-fidelity coupling with neural operators, invertible and neural networks for reduced models.</p>
+    <p>Multi-fidelity coupling with neural operators, invertible and neural networks for reduced models. Current research: Multi-fidelity coupling (finite elements and neural operators) with I. Tezaur (Sandia), S. Goswami (Johns Hopkins University); invertible neural networks for efficient reduced numerical models (INFERNO ANR project) with J. Aghili (University of Strasbourg), E. Frank (Inria Nancy Grand Est).</p>
   </div>
   </div>
 </div>
-
-
-### Current research
-
-- Projection-based model order reduction for contact problems with V. Ehrlacher (ENPC)
-- Schwarz coupling for heterogeneous and multi-physics problems with I. Tezaur (Sandia)
-- Multi-fidelity coupling (finite elements and neural operators) with I. Tezaur (Sandia), S. Goswami (Johns Hopkins University)
-- Invertible neural networks for efficient reduced numerical models (INFERNO ANR project) with J. Aghili (University of Strasbourg), E. Frank (Inria Nancy Grand Est)
-- Neural Galerkin and neural parametrizations with D. Lombardi (Inria Paris), C. Pagliantini (University of Pisa), V. Ehrlacher (ENPC)
 
 ## Supervision
 
