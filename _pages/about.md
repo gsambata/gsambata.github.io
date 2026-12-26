@@ -18,7 +18,6 @@ I am a scientific researcher (*Chargée de Recherche*) at [Inria Nancy Grand Est
 I hold a PhD in Applied Mathematics from the University of Bordeaux (2019–2022), under the supervision of [Prof. A. Iollo](https://www.math.u-bordeaux.fr/~aiollo/Home.html) and [Dr. T. Taddei](https://www.math.u-bordeaux.fr/~ttaddei/). Before my current position I was a postdoctoral associate at École Nationale des Ponts et Chaussées (CERMICS, MATHERIALS team, with [Prof. V. Ehrlacher](https://team.inria.fr/matherials/team-members/virginie-ehrlacher-galland/)).
 
 <div class="home-links">
-  <a class="home-links__btn" href="{{ base_path }}/files/cv.pdf"><i class="fas fa-file-lines" aria-hidden="true"></i> Curriculum Vitae</a>
   <a class="home-links__btn" href="{{ base_path }}/publications/"><i class="fas fa-book" aria-hidden="true"></i> Publications</a>
   <a class="home-links__btn" href="mailto:giulia.sambataro@inria.fr"><i class="fas fa-envelope" aria-hidden="true"></i> Email</a>
 </div>
@@ -86,4 +85,4 @@ I received funding through the [SIAM C.H. Robinson Postdoctoral Support Program]
 ## Contact
 
 - Email: [giulia.sambataro@inria.fr](mailto:giulia.sambataro@inria.fr)
-- More on my [CV]({{ base_path }}/files/cv.pdf), [Google Scholar](https://scholar.google.com/citations?user=PURR46sAAAAJ), and [ResearchGate](https://www.researchgate.net/profile/Giulia-Sambataro-2).
+- More on my [Google Scholar](https://scholar.google.com/citations?user=PURR46sAAAAJ) and [ResearchGate](https://www.researchgate.net/profile/Giulia-Sambataro-2).

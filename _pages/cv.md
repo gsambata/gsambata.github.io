@@ -9,8 +9,6 @@ redirect_from:
 
 {% include base_path %}
 
-You can download the full CV here: <a href="{{ base_path }}/files/cv.pdf">CV</a> (last updated November 2026).
-
 ## Education
 
 * **PhD, Applied Mathematics** — Institut de Mathématiques de Bordeaux, University of Bordeaux, France (2019–2022)
