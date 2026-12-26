@@ -28,7 +28,7 @@ I hold a PhD in Applied Mathematics and Scientific Computing from the University
 <div class="home-interests">
   <div class="home-interests__item home-interests__item--wide">
     <h4>Model order reduction for parametrized, nonlinear systems</h4>
-    <p>Projection-based and component-based model order reduction for parametrized, nonlinear systems. My PhD, in collaboration with <a href="https://www.andra.fr">Andra</a>, addressed the coupled, time-dependent and highly nonlinear Thermo-Hydro-Mechanical (THM) equations for radioactive waste repositories, where repeated parametric solves motivate component-based parametric MOR (CB-pMOR): see <a href="https://www.sciencedirect.com/science/article/pii/S0045782522007423">Iollo et al. 2023</a>, <a href="https://api.semanticscholar.org/CorpusID:265356225">Iollo et al. 2023b</a>, and my <a href="https://theses.hal.science/tel-04006932/document">PhD thesis</a>.<br><strong>Current research:</strong> Neural Galerkin and neural parametrizations with D. Lombardi (Inria Paris), C. Pagliantini (University of Pisa), V. Ehrlacher (ENPC).</p>
+    <p>Projection-based and component-based model order reduction for parametrized, nonlinear systems. My PhD, in collaboration with <a href="https://www.andra.fr">Andra</a>, addressed the coupled, time-dependent and highly nonlinear Thermo-Hydro-Mechanical (THM) equations for radioactive waste repositories, where repeated parametric solves motivate component-based parametric MOR (CB-pMOR): see <a href="https://www.sciencedirect.com/science/article/pii/S0045782522007423">Iollo et al. 2023</a>, <a href="https://api.semanticscholar.org/CorpusID:265356225">Iollo et al. 2023b</a>, and my <a href="https://theses.hal.science/tel-04006932/document">PhD thesis</a>.</p>
     <div class="home-figures">
       <figure>
         <img src="files/radioactive_gif.gif" alt="Time evolution of the temperature field in a two-repository configuration" loading="lazy">
@@ -39,6 +39,7 @@ I hold a PhD in Applied Mathematics and Scientific Computing from the University
         <figcaption>Our optimization-based method (red) with Gauss–Newton, quasi-Newton and overlapping Schwarz.</figcaption>
       </figure>
     </div>
+    <p><strong>Current research:</strong> Neural Galerkin and neural parametrizations with D. Lombardi (Inria Paris), C. Pagliantini (University of Pisa), V. Ehrlacher (ENPC).</p>
   </div>
   <div class="home-interests__item">
     <h4>Contact mechanics</h4>
